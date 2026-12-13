@@ -1,0 +1,28 @@
+# Python
+.venv/
+**/__pycache__/
+*.pyc
+
+# Environment files and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Security keys
+**/.jwt_signing_key
+
+# Generated databases
+**/chroma_db/
+**/uploads_chroma/
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.sqlite-shm
+**/*.sqlite-wal
+
+# Node
+node_modules/
+dist/
+
+# Logs
+*.log

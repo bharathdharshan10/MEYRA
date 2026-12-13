@@ -1,0 +1,67 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# Databases and local data
+*.sqlite
+*.sqlite3
+*.db
+chroma_db/
+data/
+uploads/
+
+# IDE
+.vscode/
+.DS_Store
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Security keys
+**/.jwt_signing_key
+
+# Generated vector databases
+**/chroma_db/
+**/uploads_chroma/
+
+# Local databases
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.sqlite-shm
+**/*.sqlite-wal
+
+# Logs
+*.log
+.env
+.env.*
+!.env.example
+
+**/.env
+**/.env.*
+!**/.env.example
+
+**/__pycache__/
+*.py[cod]
+**/chroma_db/
+**/uploads_chroma/
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/.jwt_signing_key
